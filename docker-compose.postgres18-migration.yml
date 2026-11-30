@@ -1,6 +1,6 @@
 services:
   postgres18-migration:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     profiles: ["postgres18-migration"]
     container_name: pixsplit-postgres18-migration
     environment:
