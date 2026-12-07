@@ -12,7 +12,7 @@ services:
         condition: service_started
 
   webhook-url-preflight:
-    image: node:22-alpine
+    image: node:25-alpine
     restart: "no"
     environment:
       ALERTMANAGER_WEBHOOK_URL_FILE: /run/secrets/alertmanager_webhook_url
